@@ -1,0 +1,25 @@
+# Downloaded inputs and local databases
+/data/
+*.csv
+*.csv.gz
+*.parquet
+*.duckdb
+*.duckdb.*
+*.db
+.qa-spill*/
+
+# Local runtimes and generated analysis output
+/.analysis-deps/
+/.venv/
+__pycache__/
+*.py[cod]
+/analysis-results.json
+/conversion-difference.html
+
+# Local credentials and configuration
+.env
+.env.*
+*.pem
+*.key
+/.aws/
+/.codex/
